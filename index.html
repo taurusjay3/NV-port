@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nhlanhla Makofane | Computer Engineer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Outfit', 'sans-serif'],
+              display: ['Syne', 'sans-serif'],
+            },
+            colors: {
+              moonstone: '#7393B3',
+              lightblue: '#ADD8E6',
+              brand: {
+                dark: '#111111', // Softer black
+                light: '#ffffff',
+              }
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      .dark ::-webkit-scrollbar-track {
+        background: #111111;
+      }
+      .dark ::-webkit-scrollbar-thumb {
+        background: #7393B3;
+        border-radius: 10px;
+      }
+      body {
+        transition: background-color 0.5s ease, color 0.5s ease;
+      }
+      .char-animation {
+        display: inline-block;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-black selection:bg-lightblue/30">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
